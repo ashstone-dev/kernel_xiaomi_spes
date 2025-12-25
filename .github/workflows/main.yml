@@ -26,7 +26,7 @@ jobs:
           aosp-gcc: true
           aosp-clang: true
           ksu-other: true
-          ksu-url: https://github.com/muralivijay/KernelSU-Next
+          ksu-url: https://github.com/KernelSU-Next/KernelSU-Next
           aosp-clang-version: r547379
           anykernel3: true
           anykernel3-url: https://github.com/muralivijay/AnyKernel3
